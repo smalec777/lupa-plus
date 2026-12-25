@@ -28,7 +28,7 @@ Potrzebny jest telefon z Androidem 8.0 lub nowszym i tylnym aparatem.
 2. Otwórz go i pozwól na instalowanie z tego źródła. Telefon może zaproponować skanowanie, bo aplikacja nie pochodzi ze Sklepu Play.
 3. Przy pierwszym uruchomieniu zezwól na używanie aparatu.
 
-Nową wersję instaluje się na starą, ustawienia zostają. Lupa+ nie ma dostępu do internetu, więc sama nie sprawdza aktualizacji. Jeśli masz konto na GitHubie, możesz włączyć powiadomienia: „Watch” → „Custom” → „Releases”.
+Nową wersję instaluje się na starą, ustawienia zostają. Numer zainstalowanej wersji widać w panelu, nad suwakiem powiększenia po prawej. Lupa+ nie ma dostępu do internetu, więc sama nie sprawdza aktualizacji. Jeśli masz konto na GitHubie, możesz włączyć powiadomienia: „Watch” → „Custom” → „Releases”.
 
 APK jest zawsze podpisany tym samym kluczem, odcisk certyfikatu SHA-256:
 
@@ -61,7 +61,7 @@ Lupa+ is a magnifier for Android phones that does not switch itself off: the scr
 
 **[Download the latest version](../../releases/latest)** on your phone, open the APK and allow installing from this source. You need Android 8.0 or newer and a rear camera.
 
-Lupa+ has no internet permission, so it cannot send anything anywhere, and it does not check for updates by itself. There are no accounts, ads or tracking.
+Lupa+ has no internet permission, so it cannot send anything anywhere, and it does not check for updates by itself. The installed version number is in the panel, above the zoom slider on the right. There are no accounts, ads or tracking.
 
 If the image is blurry up close, move the phone further away and zoom in more. If something does not work on your phone, open an [issue](../../issues). To show the camera diagnostics, press and hold the zoom number in the top left corner; a screenshot of them helps a lot. Translation fixes are welcome too.
 
