@@ -8,7 +8,7 @@
 - **Nie wyłącza się po chwili bezczynności.** Ekran i aparat działają, dopóki Lupa+ jest na ekranie. Gdy aparat się zatrzyma, program sam uruchamia go ponownie.
 - **Duże powiększenie:** dwa razy większe niż powiększenie cyfrowe samego aparatu, najwyżej 16×. Zmienisz je suwakiem, dwoma palcami albo przyciskami głośności.
 - **Zatrzymanie obrazu:** zatrzymany obraz można dalej powiększać i przesuwać.
-- **Zapis zdjęcia** do Galerii, bez przycisków na obrazie.
+- **Zapis zdjęcia** do Galerii: dokładnie to, co widać na ekranie, w tym samym powiększeniu, tylko bez przycisków.
 - **Kolory ułatwiające czytanie:** większy kontrast, czarno-białe, negatyw, żółte na czarnym, czarne na żółtym.
 - **Wygładzanie** ziarna, które widać przy dużym powiększeniu.
 - **Latarka, jasność i ostrzenie** w miejscu, którego dotkniesz.
@@ -57,7 +57,7 @@ Są tu tylko gotowe pliki do pobrania; kod źródłowy nie jest publiczny. Skła
 <a name="english"></a>
 ## English
 
-Lupa+ is a magnifier for Android phones that does not switch itself off: the screen and camera stay on until you close it. It magnifies up to twice the camera’s own digital zoom (16× at most), freezes the image so you can look around in it, saves photos to the Gallery, and has high-contrast color modes, grain smoothing, a flashlight and tap to focus. The interface is in English, Polish, German, Spanish, French and Ukrainian and follows the phone’s language.
+Lupa+ is a magnifier for Android phones that does not switch itself off: the screen and camera stay on until you close it. It magnifies up to twice the camera’s own digital zoom (16× at most), freezes the image so you can look around in it, saves exactly what you see (without the buttons) to the Gallery, and has high-contrast color modes, grain smoothing, a flashlight and tap to focus. The interface is in English, Polish, German, Spanish, French and Ukrainian and follows the phone’s language.
 
 **[Download the latest version](../../releases/latest)** on your phone, open the APK and allow installing from this source. You need Android 8.0 or newer and a rear camera.
 
