@@ -7,7 +7,7 @@
 
 - **Nie wyłącza się po chwili bezczynności.** Ekran i aparat działają, dopóki Lupa+ jest na ekranie. Gdy aparat się zatrzyma, program sam uruchamia go ponownie.
 - **Duże powiększenie:** dwa razy większe niż powiększenie cyfrowe samego aparatu, najwyżej 16×. Zmienisz je suwakiem, dwoma palcami albo przyciskami głośności, a podwójne dotknięcie włącza największe.
-- **Szybka ostrość:** Lupa+ mierzy wyraźność tego, co widać na ekranie, i gdy obraz się rozmyje, od razu każe aparatowi ostrzyć. Możesz też dotknąć wybranego miejsca albo zablokować ostrość.
+- **Szybka ostrość:** Lupa+ mierzy wyraźność tego, co widać na ekranie, i gdy obraz się rozmyje, od razu każe aparatowi ostrzyć, także gdy zbliżasz lub oddalasz telefon. Możesz też dotknąć wybranego miejsca albo zablokować ostrość.
 - **Stabilizacja** obrazu, który drży w ręce.
 - **Zatrzymanie obrazu:** zatrzymany obraz można dalej powiększać i przesuwać.
 - **Zapis zdjęcia** do Galerii: dokładnie to, co widać na ekranie, w tym samym powiększeniu, tylko bez przycisków.
@@ -45,7 +45,7 @@ Lupa+ nie ma uprawnienia do internetu, więc nie może niczego wysłać. Nie ma 
 
 ## Gdy coś nie działa
 
-- **Obraz jest ciemny przy słabym świetle:** włącz latarkę albo przesuń jasność. Aparat trzyma pełną liczbę klatek, żeby szybko ostrzyć.
+- **Obraz jest ciemny przy słabym świetle:** włącz latarkę albo przesuń jasność.
 - **Obraz jest nieostry z bliska:** odsuń telefon i zwiększ powiększenie. Aparaty zwykle nie ostrzą bliżej niż około 10 cm.
 - **Lupa gaśnie po naciśnięciu przycisku zasilania lub przejściu do innej aplikacji:** tak musi być, bo Android nie pozwala wtedy używać aparatu. Po powrocie obraz wraca sam.
 - **Inny kłopot:** opisz go w zakładce [Issues](../../issues). Przytrzymaj palec na liczbie powiększenia w lewym górnym rogu, a pojawi się okienko z danymi aparatu. Zrzut ekranu z tym okienkiem bardzo pomaga, zwłaszcza na innym modelu telefonu.
